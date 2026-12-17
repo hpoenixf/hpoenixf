@@ -2,38 +2,22 @@
   <img src="assets/profile-banner.svg" alt="hpoenixf — Frontend, Agent Systems and Fintech" width="100%" />
 </p>
 
-<p align="center">
-  <strong>全栈研发 · Agent 系统 · 金融科技</strong><br />
-  把复杂需求做成可运行的产品，把真实实践写成可复用的经验。
-</p>
+**从前端到金融 Agent。** 我是 hpoenixf。过去十年做软件，其中五年做金融业务系统，曾在阿里、腾讯及外企工作。现在主要做证券投研 Agent，关心两个很实际的问题：一份报告能不能追到原始证据？任务中断之后，能不能接着上次做，而不是从头再来？
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Role-Full%20Stack-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=172A3A" alt="Role: Full Stack" />
-  <img src="https://img.shields.io/badge/Focus-Agent%20Engineering-2563EB?style=for-the-badge&amp;labelColor=172A3A" alt="Focus: Agent Engineering" />
-  <img src="https://img.shields.io/badge/Domain-Fintech-0F766E?style=for-the-badge&amp;labelColor=172A3A" alt="Domain: Fintech" />
-</p>
+[个人博客](https://hpoenixf.com/) · [Agent 工程文集](https://hpoenixf.com/eff-agent-article/) · [Fundlix](https://github.com/hpoenixf/fundlix)
 
-<p align="center">
-  <a href="https://hpoenixf.com/"><img src="https://img.shields.io/badge/Blog-hpoenixf.com-173B43?style=flat-square&amp;labelColor=172A3A" alt="Blog: hpoenixf.com" /></a>
-  <a href="https://github.com/hpoenixf?tab=followers"><img src="https://img.shields.io/github/followers/hpoenixf?style=flat-square&amp;color=2563EB&amp;labelColor=172A3A" alt="GitHub followers" /></a>
-  <a href="https://github.com/hpoenixf?tab=repositories"><img src="https://img.shields.io/github/stars/hpoenixf?affiliations=OWNER&amp;style=flat-square&amp;color=D97706&amp;labelColor=172A3A" alt="Stars across owned GitHub repositories" /></a>
-</p>
+## 正在做
 
-## 关于我
+- **[Fundlix](https://github.com/hpoenixf/fundlix)**：面向财富管理与投资的开源研究工作台，原名 Open ETF Agent。做完一份研究，可以回到报告的原始证据，也能从历史会话读回原回答。[项目介绍](https://hpoenixf.com/eff-agent-article/open-etf-agent)
+- **[Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite)**：把做 Agent 时反复用到的需求澄清、架构审查和交付验收整理成独立工具。[设计与用法](https://hpoenixf.com/eff-agent-article/articles/agent-engineering-suite)
 
-我是 hpoenixf，拥有 **10 年开发经验、5 年金融业务系统研发经验**。专注金融科技与 AI Agent 工程实践。曾就职于阿里、腾讯及外企。
+## 从哪篇开始读
 
-- **从界面到交付：** 关注设计系统、复杂交互、状态管理与端到端质量。
-- **从模型到系统：** 关注工具、上下文、记忆、恢复及交付怎样协同工作。
-- **从数据到结论：** 关注金融数据口径、计算可复现和结果可追溯。
+- **[当模型、Agent 框架和服务都在变化，业务如何持续演进？](https://github.com/hpoenixf/eff-agent-article/blob/main/articles/agent-independent-evolution-panorama.md)**：从一次换执行引擎的需求出发，讲怎样把可以替换的实现和必须保住的业务行为分开。
+- **[前端程序员与后端开发转型做 Agent 的区别在哪里？](https://github.com/hpoenixf/eff-agent-article/blob/main/articles/agent-role-transition-across-six-layers.md)**：从一个「重试」按钮看前端、后端、业务和运营各从哪里切入，又怎样接手完整的交付。
 
-## 正在构建
+## In English
 
-| 项目与文集 | 可以从这里获得什么 |
-| --- | --- |
-| [Open ETF Agent](https://github.com/hpoenixf/open-etf-agent) | 从一份能打开、能核对来源的报告开始，逐版构建研究 Agent。 |
-| [Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite) | 从需求、Spec、架构审查到 History、文档、成熟度与 Roadmap 的研发套件。[阅读完整介绍](https://hpoenixf.com/eff-agent-article/articles/agent-engineering-suite)。 |
-| [ETF Agent · Engineering Notes](https://hpoenixf.com/eff-agent-article/) | 从真实开发与故障出发，讲解模块机制、架构取舍与研发方法。 |
-| [个人博客](https://hpoenixf.com/) | 前端工程、金融科技、AI 辅助研发及长期实践记录。 |
+I started in frontend engineering and now build agents for investment research. My focus is on making research auditable: a reader can trace a report back to its evidence and recover the original answer without asking the model to recreate it.
 
-
+Start with [Fundlix](https://github.com/hpoenixf/fundlix) or browse the [engineering notes in English](https://hpoenixf.com/eff-agent-article/en/).
