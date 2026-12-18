@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="hpoenixf — Agent Engineering and Fintech" width="100%" />
+  <img src="assets/profile-banner.svg" alt="hpoenixf — Securities Research Agent Architect &amp; Technical Lead" width="100%" />
 </p>
 
-**金融 Agent · 系统工程** 我是 hpoenixf。过去十年做软件，其中五年做金融业务系统，曾在阿里、腾讯及外企工作。现在主要做证券投研 Agent，关心两个很实际的问题：一份报告能不能追到原始证据？任务中断之后，能不能接着上次做，而不是从头再来？
+**证券投研 Agent 架构师与技术负责人**
+
+我是 hpoenixf。过去十年做软件，其中五年做金融业务系统，曾在阿里、腾讯及外企工作。现在负责证券投研 Agent 的架构与技术交付，关心两个很实际的问题：一份报告能不能追到原始证据？任务中断之后，能不能接着上次做，而不是从头再来？
 
 [个人博客](https://hpoenixf.com/) · [Agent 工程文集](https://hpoenixf.com/eff-agent-article/) · [Fundlix](https://github.com/hpoenixf/fundlix)
 
@@ -18,6 +20,6 @@
 
 ## In English
 
-I build agents and research systems for investing. My focus is on making research auditable: a reader can trace a report back to its evidence and recover the original answer without asking the model to recreate it.
+**Securities Research Agent Architect & Technical Lead.** I design and lead the development of agent systems for securities research. My focus is on making research auditable: a reader can trace a report back to its evidence and recover the original answer without asking the model to recreate it.
 
 Start with [Fundlix](https://github.com/hpoenixf/fundlix) or browse the [engineering notes in English](https://hpoenixf.com/eff-agent-article/en/).
