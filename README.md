@@ -19,7 +19,7 @@
 
 ## 从哪篇开始读
 
-- **[当模型、Agent 框架和服务都在变化，业务如何持续演进？](https://github.com/hpoenixf/eff-agent-article/blob/main/articles/agent-independent-evolution-panorama.md)**：从一次换执行引擎的需求出发，讲怎样把可以替换的实现和必须保住的业务行为分开。
+- **[当模型、Agent 框架和服务都在变化，业务如何持续演进？](https://github.com/hpoenixf/fundlix-article/blob/main/articles/agent-independent-evolution-panorama.md)**：从一次换执行引擎的需求出发，讲怎样把可以替换的实现和必须保住的业务行为分开。
 - **[为什么 Agent 需要 Workspace？](https://hpoenixf.com/eff-agent-article/articles/agent-research-workspace-goal-continuity)**：从一项反复更新的研究出发，讲清回看原答、引用旧材料与继续同一个研究目标有什么区别。
 
 ## In English
