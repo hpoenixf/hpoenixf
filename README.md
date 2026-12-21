@@ -2,16 +2,20 @@
   <img src="assets/profile-banner.svg" alt="hpoenixf — Securities Research Agent Architect &amp; Technical Lead" width="100%" />
 </p>
 
-**证券投研 Agent 架构师与技术负责人**
+**证券投研 Agent 架构师与技术负责人 · Building [Fundlix](https://hpoenixf.com/fundlix/zh-CN/)**
 
-我是 hpoenixf。过去十年做软件，其中五年做金融业务系统，曾在阿里、腾讯及外企工作。现在负责证券投研 Agent 的架构与技术交付，关心两个很实际的问题：一份报告能不能追到原始证据？任务中断之后，能不能接着上次做，而不是从头再来？
+我做金融 AI，最常追问两件事。报告里的数字，读者能自己查到吗？任务突然中断，系统知道哪些操作不能再做一次吗？
 
-[个人博客](https://hpoenixf.com/) · [Agent 工程文集](https://hpoenixf.com/eff-agent-article/) · [Fundlix](https://github.com/hpoenixf/fundlix)
+[核对 IVV 的 0.03% 年度运营费用](https://hpoenixf.com/fundlix/zh-CN/try/#ivv-disclosure) · [复算两只模拟基金的持仓重合度](https://hpoenixf.com/fundlix/zh-CN/try/#fund-holdings-overlap) · [个人博客](https://hpoenixf.com/) · [工程文集](https://hpoenixf.com/eff-agent-article/)
 
-## 正在做
+## 我在做的四个开源项目
 
-- **[Fundlix](https://github.com/hpoenixf/fundlix)**：面向财富管理与投资的开源研究工作台，原名 Open ETF Agent。做完一份研究，可以回到报告的原始证据，也能从历史会话读回原回答。[项目介绍](https://hpoenixf.com/eff-agent-article/open-etf-agent)
-- **[Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite)**：把做 Agent 时反复用到的需求澄清、架构审查和交付验收整理成独立工具。[设计与用法](https://hpoenixf.com/eff-agent-article/articles/agent-engineering-suite)
+| 项目 | 解决的问题 |
+| --- | --- |
+| [Fundlix](https://github.com/hpoenixf/fundlix) | 投资研究与家庭财富规划。沿引用查原始披露，重开会话时读回原报告。 |
+| [Fundlix Data](https://github.com/hpoenixf/fundlix-data) | 查一个历史数字时，分清数据所属日期和当时已经公开的版本。 |
+| [Fundlix Eval](https://github.com/hpoenixf/fundlix-eval) | 保留模型原答与逐题评分，检查数字、引文和证据不足时的处理。 |
+| [Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite) | 把需求澄清、架构审查和交付验收做成可复用的研发工具。[设计与用法](https://hpoenixf.com/eff-agent-article/articles/agent-engineering-suite) |
 
 ## 从哪篇开始读
 
@@ -20,6 +24,6 @@
 
 ## In English
 
-**Securities Research Agent Architect & Technical Lead.** I design and lead the development of agent systems for securities research. My focus is on making research auditable: a reader can trace a report back to its evidence and recover the original answer without asking the model to recreate it.
+I lead engineering for securities research agents and build [Fundlix](https://hpoenixf.com/fundlix/), an open-source workspace for investment research and wealth planning. I focus on tracing financial claims to original disclosures and recovering interrupted work without blindly repeating actions.
 
-Start with [Fundlix](https://github.com/hpoenixf/fundlix) or browse the [engineering notes in English](https://hpoenixf.com/eff-agent-article/en/).
+[Trace IVV’s annual expenses](https://hpoenixf.com/fundlix/try/#ivv-disclosure) · [Explore Fundlix Eval](https://hpoenixf.com/fundlix/eval/) · [Read the engineering notes](https://hpoenixf.com/eff-agent-article/en/)
