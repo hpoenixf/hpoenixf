@@ -6,7 +6,7 @@
 
 我做金融 AI，最常追问两件事。报告里的数字，读者能自己查到吗？任务突然中断，系统知道哪些操作不能再做一次吗？
 
-[核对 IVV 的 0.03% 年度运营费用](https://hpoenixf.com/fundlix/zh-CN/try/#ivv-disclosure) · [复算两只模拟基金的持仓重合度](https://hpoenixf.com/fundlix/zh-CN/try/#fund-holdings-overlap) · [个人博客](https://hpoenixf.com/) · [工程文集](https://hpoenixf.com/eff-agent-article/)
+[核对 IVV 的 0.03% 年度运营费用](https://hpoenixf.com/fundlix/zh-CN/try/#ivv-disclosure) · [复算两只模拟基金的持仓重合度](https://hpoenixf.com/fundlix/zh-CN/try/#fund-holdings-overlap) · [个人博客](https://hpoenixf.com/) · [工程文集](https://hpoenixf.com/fundlix-article/)
 
 ## 我在做的四个开源项目
 
@@ -15,15 +15,15 @@
 | [Fundlix](https://github.com/hpoenixf/fundlix) | 投资研究与家庭财富规划。沿引用查原始披露，重开会话时读回原报告。 |
 | [Fundlix Data](https://github.com/hpoenixf/fundlix-data) | 查一个历史数字时，分清数据所属日期和当时已经公开的版本。 |
 | [Fundlix Eval](https://github.com/hpoenixf/fundlix-eval) | 保留模型原答与逐题评分，检查数字、引文和证据不足时的处理。 |
-| [Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite) | 把需求澄清、架构审查和交付验收做成可复用的研发工具。[设计与用法](https://hpoenixf.com/eff-agent-article/articles/agent-engineering-suite) |
+| [Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite) | 把需求澄清、架构审查和交付验收做成可复用的研发工具。[设计与用法](https://hpoenixf.com/fundlix-article/articles/agent-engineering-suite) |
 
 ## 从哪篇开始读
 
 - **[当模型、Agent 框架和服务都在变化，业务如何持续演进？](https://github.com/hpoenixf/fundlix-article/blob/main/articles/agent-independent-evolution-panorama.md)**：从一次换执行引擎的需求出发，讲怎样把可以替换的实现和必须保住的业务行为分开。
-- **[为什么 Agent 需要 Workspace？](https://hpoenixf.com/eff-agent-article/articles/agent-research-workspace-goal-continuity)**：从一项反复更新的研究出发，讲清回看原答、引用旧材料与继续同一个研究目标有什么区别。
+- **[为什么 Agent 需要 Workspace？](https://hpoenixf.com/fundlix-article/articles/agent-research-workspace-goal-continuity)**：从一项反复更新的研究出发，讲清回看原答、引用旧材料与继续同一个研究目标有什么区别。
 
 ## In English
 
 I lead engineering for securities research agents and build [Fundlix](https://hpoenixf.com/fundlix/), an open-source workspace for investment research and wealth planning. I focus on tracing financial claims to original disclosures and recovering interrupted work without blindly repeating actions.
 
-[Trace IVV’s annual expenses](https://hpoenixf.com/fundlix/try/#ivv-disclosure) · [Explore Fundlix Eval](https://hpoenixf.com/fundlix/eval/) · [Read the engineering notes](https://hpoenixf.com/eff-agent-article/en/)
+[Trace IVV’s annual expenses](https://hpoenixf.com/fundlix/try/#ivv-disclosure) · [Explore Fundlix Eval](https://hpoenixf.com/fundlix/eval/) · [Read the engineering notes](https://hpoenixf.com/fundlix-article/en/)
