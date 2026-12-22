@@ -8,7 +8,7 @@
 
 [我的基金涨了，为什么还跑输指数？（模拟案例）](https://hpoenixf.com/fundlix/zh-CN/try/#fund-vs-benchmark) · [复算两只模拟基金的持仓重合度](https://hpoenixf.com/fundlix/zh-CN/try/#fund-holdings-overlap) · [个人博客](https://hpoenixf.com/) · [工程文集](https://hpoenixf.com/fundlix-article/)
 
-## 我在做的四个开源项目
+## 我在做的五个开源项目
 
 | 项目 | 解决的问题 |
 | --- | --- |
@@ -16,6 +16,7 @@
 | [Fundlix Data](https://github.com/hpoenixf/fundlix-data) | 查一个历史数字时，分清数据所属日期和当时已经公开的版本。 |
 | [Fundlix Eval](https://github.com/hpoenixf/fundlix-eval) | 保留模型原答与逐题评分，检查数字、引文和证据不足时的处理。 |
 | [Agent Engineering Suite](https://github.com/hpoenixf/agent-engineering-suite) | 把需求澄清、架构审查和交付验收做成可复用的研发工具。[设计与用法](https://hpoenixf.com/fundlix-article/articles/agent-engineering-suite) |
+| [Agent Harness Lab](https://github.com/hpoenixf/agent-harness-lab) | 探索 Agent 核心机制，提供工程教学和《从零构建 Agent Harness》系列配套代码。按实验与书稿进展低频更新，业务功能留在产品仓库。[动手改错一处引用](https://github.com/hpoenixf/agent-harness-lab/tree/main/examples/replay-lab) |
 
 ## 从哪篇开始读
 
@@ -25,5 +26,7 @@
 ## In English
 
 I lead engineering for securities research agents and build [Fundlix](https://hpoenixf.com/fundlix/), an open-source workspace for investment research and wealth planning. I focus on tracing financial claims to original disclosures and recovering interrupted work without blindly repeating actions.
+
+I also maintain [Agent Harness Lab](https://github.com/hpoenixf/agent-harness-lab) for research on agent internals, hands-on teaching and companion code for my book series. I update it when experiments or book editions warrant a change and keep product features in separate repositories.
 
 [My fund gained. Why did it lag the index? (Synthetic example)](https://hpoenixf.com/fundlix/try/#fund-vs-benchmark) · [Explore Fundlix Eval](https://hpoenixf.com/fundlix/eval/) · [Read the engineering notes](https://hpoenixf.com/fundlix-article/en/)
