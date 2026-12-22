@@ -6,7 +6,7 @@
 
 我做金融 AI，最常追问两件事。报告里的数字，读者能自己查到吗？任务突然中断，系统知道哪些操作不能再做一次吗？
 
-[核对 IVV 的 0.03% 年度运营费用](https://hpoenixf.com/fundlix/zh-CN/try/#ivv-disclosure) · [复算两只模拟基金的持仓重合度](https://hpoenixf.com/fundlix/zh-CN/try/#fund-holdings-overlap) · [个人博客](https://hpoenixf.com/) · [工程文集](https://hpoenixf.com/fundlix-article/)
+[我的基金涨了，为什么还跑输指数？（模拟案例）](https://hpoenixf.com/fundlix/zh-CN/try/#fund-vs-benchmark) · [复算两只模拟基金的持仓重合度](https://hpoenixf.com/fundlix/zh-CN/try/#fund-holdings-overlap) · [个人博客](https://hpoenixf.com/) · [工程文集](https://hpoenixf.com/fundlix-article/)
 
 ## 我在做的四个开源项目
 
@@ -26,4 +26,4 @@
 
 I lead engineering for securities research agents and build [Fundlix](https://hpoenixf.com/fundlix/), an open-source workspace for investment research and wealth planning. I focus on tracing financial claims to original disclosures and recovering interrupted work without blindly repeating actions.
 
-[Trace IVV’s annual expenses](https://hpoenixf.com/fundlix/try/#ivv-disclosure) · [Explore Fundlix Eval](https://hpoenixf.com/fundlix/eval/) · [Read the engineering notes](https://hpoenixf.com/fundlix-article/en/)
+[My fund gained. Why did it lag the index? (Synthetic example)](https://hpoenixf.com/fundlix/try/#fund-vs-benchmark) · [Explore Fundlix Eval](https://hpoenixf.com/fundlix/eval/) · [Read the engineering notes](https://hpoenixf.com/fundlix-article/en/)
